@@ -75,6 +75,7 @@ $> docker run --name (nombre_imagen_base_de_datos) -e POSTGRES_USER=(nombre_usua
 ```
 
 Finalmente, para correr tanto base de datos y microservicio, se debe correr este comando, el cual construirá la imagen del microservicio routes y correrá la base de datos
+NOTA IMPORTANTE:Correr este comando estando en la carpeta routes
 
 ```bash
 $> docker build -t routes .
@@ -148,7 +149,13 @@ docker run -e DB_USER=(usuario) -e DB_PASSWORD=(contraseña) -e DB_HOST=host.doc
 
 ## Pruebas
 
-Explica y brinda comandos para ejecutar las pruebas del proyecto.
+Estando en la carpeta Tests de routes, correr el siguiente comando
+```bash
+pytest --cov-fail-under=70 --cov=src
+pytest --cov-fail-under=70 --cov=src --cov-report=html
+```
+pytest --cov-fail-under=70 --cov=src
+pytest --cov-fail-under=70 --cov=src --cov-report=html
 
 ## Otras Características (opcional)
 
