@@ -107,7 +107,44 @@ docker run -e DB_USER=(usuario) -e DB_PASSWORD=(contraseña) -e DB_HOST=host.doc
 | **Query Parameters** | `flight` (opcional) Filtra trayectos por ID de vuelo.                                            |
 | **Respuesta**     | `200 OK` con una lista de trayectos.<br>`400 Bad Request` si hay errores en los parámetros.     |
 
-### 3
+### 3. Obtener Trayecto por ID
+
+| **Campo**         | **Valor**                                                                                       |
+|-------------------|-------------------------------------------------------------------------------------------------|
+| **URL**           | `/routes/<id>`                                                                                 |
+| **Método**        | `GET`                                                                                         |
+| **Descripción**   | Obtiene los detalles de un trayecto por su ID.                                                  |
+| **Headers**       | `Authorization: Bearer <token>`                                                                |
+| **Respuesta**     | `200 OK` con los detalles del trayecto.<br>`400 Bad Request` si el ID es inválido.<br>`404 Not Found` si el trayecto no existe. |
+
+### 4. Eliminar Trayecto
+
+| **Campo**         | **Valor**                                                                                       |
+|-------------------|-------------------------------------------------------------------------------------------------|
+| **URL**           | `/routes/<id>`                                                                                 |
+| **Método**        | `DELETE`                                                                                      |
+| **Descripción**   | Elimina un trayecto por su ID.                                                                  |
+| **Headers**       | `Authorization: Bearer <token>`                                                                |
+| **Respuesta**     | `200 OK` si el trayecto fue eliminado.<br>`400 Bad Request` si el ID es inválido.<br>`404 Not Found` si el trayecto no existe. |
+
+### 5. Verificar Estado del Servicio
+
+| **Campo**         | **Valor**                                                                                       |
+|-------------------|-------------------------------------------------------------------------------------------------|
+| **URL**           | `/routes/ping`                                                                                 |
+| **Método**        | `GET`                                                                                         |
+| **Descripción**   | Verifica que el servicio esté funcionando.                                                     |
+| **Respuesta**     | `200 OK` con el mensaje `{"message": "pong"}`.                                                  |
+
+### 6. Resetear Base de Datos
+
+| **Campo**         | **Valor**                                                                                       |
+|-------------------|-------------------------------------------------------------------------------------------------|
+| **URL**           | `/routes/reset`                                                                               |
+| **Método**        | `POST`                                                                                        |
+| **Descripción**   | Elimina todos los datos de la base de datos.                                                    |
+| **Respuesta**     | `200 OK` si los datos fueron eliminados.<br>`500 Internal Server Error` si ocurre un error.   |
+
 
 ## Pruebas
 
