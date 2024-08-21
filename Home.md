@@ -107,7 +107,6 @@ docker run -e DB_USER=(usuario) -e DB_PASSWORD=(contraseña) -e DB_HOST=host.doc
 |                   | }                                                                                             |
 |                   | ```                                                                                           |
 
-
 ## Pruebas
 
 Explica y brinda comandos para ejecutar las pruebas del proyecto.
