@@ -94,7 +94,7 @@ docker run -e DB_USER=(usuario) -e DB_PASSWORD=(contraseña) -e DB_HOST=host.doc
 | **Método**        | `POST`                                                                                        |
 | **Descripción**   | Crea un nuevo trayecto.                                                                        |
 | **Headers**       | `Authorization: Bearer <token>`                                                                |
-| **Body**          | ```json                                                                                       |
+| **Body**           ```json                                                                                       |
 |                    {                                                                                             |
 |                      "flightId": "string",                                                                       |
 |                      "sourceAirportCode": "string",                                                              |
