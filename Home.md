@@ -95,17 +95,17 @@ docker run -e DB_USER=(usuario) -e DB_PASSWORD=(contraseña) -e DB_HOST=host.doc
 | **Descripción**   | Crea un nuevo trayecto.                                                                        |
 | **Headers**       | `Authorization: Bearer <token>`                                                                |
 | **Body**          | ```json                                                                                       |
-|                   | {                                                                                             |
-|                   |   "flightId": "string",                                                                       |
-|                   |   "sourceAirportCode": "string",                                                              |
-|                   |   "sourceCountry": "string",                                                                  |
-|                   |   "destinyAirportCode": "string",                                                             |
-|                   |   "destinyCountry": "string",                                                                 |
-|                   |   "bagCost": "number",                                                                        |
-|                   |   "plannedStartDate": "ISO 8601 string",                                                      |
-|                   |   "plannedEndDate": "ISO 8601 string"                                                         |
-|                   | }                                                                                             |
-|                   | ```                                                                                           |
+|                    {                                                                                             |
+|                      "flightId": "string",                                                                       |
+|                      "sourceAirportCode": "string",                                                              |
+|                      "sourceCountry": "string",                                                                  |
+|                      "destinyAirportCode": "string",                                                             |
+|                      "destinyCountry": "string",                                                                 |
+|                      "bagCost": "number",                                                                        |
+|                      "plannedStartDate": "ISO 8601 string",                                                      |
+|                      "plannedEndDate": "ISO 8601 string"                                                         |
+|                    }                                                                                             |
+|                    ```                                                                                           |
 
 ## Pruebas
 
