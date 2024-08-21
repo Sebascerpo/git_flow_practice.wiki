@@ -94,18 +94,20 @@ docker run -e DB_USER=(usuario) -e DB_PASSWORD=(contraseña) -e DB_HOST=host.doc
 | **Método**        | `POST`                                                                                        |
 | **Descripción**   | Crea un nuevo trayecto.                                                                        |
 | **Headers**       | `Authorization: Bearer <token>`                                                                |
-| **Body**           ```json                                                                                       |
-|                    {                                                                                             |
-|                      "flightId": "string",                                                                       |
-|                      "sourceAirportCode": "string",                                                              |
-|                      "sourceCountry": "string",                                                                  |
-|                      "destinyAirportCode": "string",                                                             |
-|                      "destinyCountry": "string",                                                                 |
-|                      "bagCost": "number",                                                                        |
-|                      "plannedStartDate": "ISO 8601 string",                                                      |
-|                      "plannedEndDate": "ISO 8601 string"                                                         |
-|                    }                                                                                             |
-|                    ```                                                                                           |
+| **Body**          | ```json<br>{<br>  "flightId": "string",<br>  "sourceAirportCode": "string",<br>  "sourceCountry": "string",<br>  "destinyAirportCode": "string",<br>  "destinyCountry": "string",<br>  "bagCost": "number",<br>  "plannedStartDate": "ISO 8601 string",<br>  "plannedEndDate": "ISO 8601 string"<br>}<br>``` |
+
+### 2. Obtener Trayectos
+
+| **Campo**         | **Valor**                                                                                       |
+|-------------------|-------------------------------------------------------------------------------------------------|
+| **URL**           | `/routes`                                                                                      |
+| **Método**        | `GET`                                                                                         |
+| **Descripción**   | Obtiene una lista de trayectos.                                                                 |
+| **Headers**       | `Authorization: Bearer <token>`                                                                |
+| **Query Parameters** | `flight` (opcional) Filtra trayectos por ID de vuelo.                                            |
+| **Respuesta**     | `200 OK` con una lista de trayectos.<br>`400 Bad Request` si hay errores en los parámetros.     |
+
+### 3
 
 ## Pruebas
 
